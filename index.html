@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div>
+      <button id="popup">დაგვიკავშირდი</button>
+    </div>
+
+    <dialog id="dialog">
+      <button id="close" data-close>X</button>
+      <form id="form">
+        <div class="input-group">
+          <label for="id-number">პირადი ნომერი <span class="for-id">11 ციფრი</span> <span class="emoji"></span></label>
+          <input
+            type="text"
+            name="id-number"
+            id="id-number"
+            maxlength="11"
+            minlength="11"
+            pattern="\d{11}"
+            placeholder="შეიყვანე პირადი ნომერი "
+            required
+          />
+
+          <span class="message"></span>
+        </div>
+        <div class="input-group">
+          <label for="mobile-number"> ტელეფონის ნომერი <span class="emoji"></span></label>
+          <input
+            type="text"
+            name="mobile-number"
+            id="mobile-number"
+            maxlength="9"
+            minlength="9"
+            pattern="\d{9}"
+            placeholder="შეიყვანე მობილურის ნომერი"
+            required
+          />
+
+          <span class="message"></span>
+        </div>
+        <div class="input-group">
+          <label for="job-description"> სამუშაო აღწერა</label>
+          <textarea
+            name="job-description"
+            id="job-description"
+            maxlength="50"
+            rows="4"
+            placeholder="დაწერეთ თქვენს შესახებ..."
+          ></textarea>
+          <span id="char-limit-msg"> </span>
+        </div>
+        <button type="submit" id="submit">გაგზავნა</button>
+      </form>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.message {
+  font-size: 12px;
+}
+#close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  border: 1px solid black;
+  font-size: 15px;
+  padding: 5px;
+  cursor: pointer;
+  color: #ffffff;
+  border-radius: 50%;
+  width: 28px;
+}
+.input-group {
+  &.error {
+    input {
+      border-color: red;
+    }
+
+    span {
+      color: red;
+    }
+  }
+  &.success {
+    input {
+      border-color: green;
+    }
+
+    span {
+      color: green;
+    }
+  }
+}
+#submit {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+}
+.for-id {
+  font-size: 9px;
+  color: #777070;
+}
+dialog {
+  display: none;
+  width: 400px;
+  height: 450px;
+  margin: auto;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+
+  &::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+}
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#form {
+  margin-top: 20px;
+  width: 100%;
+}
+#form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+textarea {
+  width: 80%;
+  height: 100px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+}
+#popup {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 200px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+}
